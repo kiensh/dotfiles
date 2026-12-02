@@ -2,7 +2,7 @@
   "env": {
     "ANTHROPIC_AUTH_TOKEN": "copilot-bridge",
     "ANTHROPIC_BASE_URL": "http://localhost:8765/cc",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5.5"
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "gpt-6.2-astra"
   },
   "permissions": {
     "deny": [
@@ -36,9 +36,11 @@
     ]
   },
   "enabledPlugins": {
-    "swift-lsp@claude-plugins-official": true
+    "swift-lsp@claude-plugins-official": true,
+    "gopls-lsp@claude-plugins-official": true
   },
   "forceLoginMethod": "claudeai",
+  "feedbackDrafts": "off",
   "alwaysThinkingEnabled": true,
   "effortLevel": "xhigh",
   "tui": "default",
@@ -72,6 +74,5 @@
       "**Org-specific CLIs**: None configured"
     ]
   },
-  "autoUpdaterChannel": "stable",
-  "feedbackDrafts": "off"
+  "autoUpdaterChannel": "stable"
 }
