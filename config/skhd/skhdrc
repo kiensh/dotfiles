@@ -17,8 +17,11 @@ cmd - p : yabai -m window --focus stack.prev || yabai -m window --focus stack.la
 #cmd - g: yabai -m display --focus east
 
 # -- Modifying the Layout --
-# cmd - s : yabai -m space --layout stack
-cmd - e : yabai -m space --layout bsp
+# toggle the current space between stack and bsp
+cmd - e : case "$(yabai -m query --spaces --space | jq -r '.type')" in \
+    stack) yabai -m space --layout bsp ;; \
+    bsp)   yabai -m space --layout stack ;; \
+    esac
 
 # rotate layout clockwise
 # cmd - r : yabai -m space --rotate 270
