@@ -9,8 +9,8 @@ cmd - h : yabai -m window --focus west
 cmd - l : yabai -m window --focus east
 
 # change window focus within stack
-# cmd - n : yabai -m window --stack stack.next
-# cmd - p : yabai -m window --stack stack.prev
+cmd - n : yabai -m window --focus stack.next || yabai -m window --focus stack.first
+cmd - p : yabai -m window --focus stack.prev || yabai -m window --focus stack.last
 
 #change focus between external displays (left and right)
 #cmd - s: yabai -m display --focus west
