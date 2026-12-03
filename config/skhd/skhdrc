@@ -8,10 +8,6 @@ cmd - l : ~/.config/skhd/focus-window 2 east
 cmd - j : ~/.config/skhd/focus-window 3 south
 cmd - k : ~/.config/skhd/focus-window 4 north
 
-# change window focus within stack
-cmd - n : yabai -m window --focus stack.next || yabai -m window --focus stack.first
-cmd - p : yabai -m window --focus stack.prev || yabai -m window --focus stack.last
-
 # Option uses the same stack positions regardless of the space layout
 alt - h : yabai -m window --focus stack.1
 alt - l : yabai -m window --focus stack.2
