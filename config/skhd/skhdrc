@@ -8,12 +8,6 @@ cmd - l : ~/.config/skhd/focus-window 2 east
 cmd - j : ~/.config/skhd/focus-window 3 south
 cmd - k : ~/.config/skhd/focus-window 4 north
 
-# Option uses the same stack positions regardless of the space layout
-alt - h : yabai -m window --focus stack.1
-alt - l : yabai -m window --focus stack.2
-alt - j : yabai -m window --focus stack.3
-alt - k : yabai -m window --focus stack.4
-
 #change focus between external displays (left and right)
 #cmd - s: yabai -m display --focus west
 #cmd - g: yabai -m display --focus east
