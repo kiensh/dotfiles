@@ -1,0 +1,7 @@
+#!/bin/sh
+# Focus by stack position or BSP direction, depending on the current Space.
+layout=$(yabai -m query --spaces --space | jq -er '.type') || exit 1
+case "$layout" in
+    stack) exec yabai -m window --focus "stack.$1" ;;
+    bsp)   exec yabai -m window --focus "$2" ;;
+esac

@@ -2,21 +2,21 @@ shift + cmd - q : yabai -m window --close
 
 # -- Changing Window Focus --
 
-# change window focus within space
-cmd - j : yabai -m window --focus south
-cmd - k : yabai -m window --focus north
-cmd - h : yabai -m window --focus west
-cmd - l : yabai -m window --focus east
+# focus by stack position or BSP direction
+cmd - h : ~/.config/skhd/focus-window 1 west
+cmd - l : ~/.config/skhd/focus-window 2 east
+cmd - j : ~/.config/skhd/focus-window 3 south
+cmd - k : ~/.config/skhd/focus-window 4 north
 
 # change window focus within stack
 cmd - n : yabai -m window --focus stack.next || yabai -m window --focus stack.first
 cmd - p : yabai -m window --focus stack.prev || yabai -m window --focus stack.last
 
-# focus stack positions 1–4 with Option and the home row
+# Option uses the same stack positions regardless of the space layout
 alt - h : yabai -m window --focus stack.1
-alt - j : yabai -m window --focus stack.2
-alt - k : yabai -m window --focus stack.3
-alt - l : yabai -m window --focus stack.4
+alt - l : yabai -m window --focus stack.2
+alt - j : yabai -m window --focus stack.3
+alt - k : yabai -m window --focus stack.4
 
 #change focus between external displays (left and right)
 #cmd - s: yabai -m display --focus west
