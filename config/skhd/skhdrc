@@ -35,8 +35,11 @@ cmd - y : yabai -m space --mirror y-axis
 
 # -- Modifying Window Size --
 
-# maximize a window
-cmd - m : yabai -m window --toggle zoom-fullscreen
+# cycle through a stack, or toggle maximize in BSP
+cmd - m : case "$(yabai -m query --spaces --space | jq -r '.type')" in \
+    stack) yabai -m window --focus stack.next 2>/dev/null || yabai -m window --focus stack.first ;; \
+    bsp)   yabai -m window --toggle zoom-fullscreen ;; \
+    esac
 
 # balance out tree of windows (resize to occupy same area)
 shift + cmd - e : yabai -m space --balance
