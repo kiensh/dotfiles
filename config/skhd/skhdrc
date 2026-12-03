@@ -23,7 +23,7 @@ cmd - e : case "$(yabai -m query --spaces --space | jq -r '.type')" in \
 # cmd - r : yabai -m space --rotate 270
 
 # flip along y-axis
-cmd - y : yabai -m space --mirror y-axis
+# cmd - y : yabai -m space --mirror y-axis
 
 # flip along x-axis
 # Default 'cut' shortcut
@@ -42,7 +42,7 @@ cmd - m : case "$(yabai -m query --spaces --space | jq -r '.type')" in \
     esac
 
 # balance out tree of windows (resize to occupy same area)
-shift + cmd - e : yabai -m space --balance
+# shift + cmd - e : yabai -m space --balance
 
 # -- Moving Windows Around --
 
@@ -86,5 +86,5 @@ shift + cmd - 0 : yabai -m window --space 10;
 #ctrl + cmd - s : yabai --start-service
 shift + cmd - r : yabai --restart-service;
 
-cmd - o : /Users/kien/Downloads/.venv/bin/python ~/Downloads/switch_scene.py "Scene"
-shift + cmd - o : /Users/kien/Downloads/.venv/bin/python ~/Downloads/switch_scene.py "Scene 2"
+# cmd - o : /Users/kien/Downloads/.venv/bin/python ~/Downloads/switch_scene.py "Scene"
+# shift + cmd - o : /Users/kien/Downloads/.venv/bin/python ~/Downloads/switch_scene.py "Scene 2"
