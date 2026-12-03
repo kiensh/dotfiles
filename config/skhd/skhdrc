@@ -12,11 +12,11 @@ cmd - l : yabai -m window --focus east
 cmd - n : yabai -m window --focus stack.next || yabai -m window --focus stack.first
 cmd - p : yabai -m window --focus stack.prev || yabai -m window --focus stack.last
 
-# focus a window by its position in the current stack
-ctrl + cmd - 1 : yabai -m window --focus stack.1
-ctrl + cmd - 2 : yabai -m window --focus stack.2
-ctrl + cmd - 3 : yabai -m window --focus stack.3
-ctrl + cmd - 4 : yabai -m window --focus stack.4
+# focus stack positions 1–4 with Option and the home row
+alt - h : yabai -m window --focus stack.1
+alt - j : yabai -m window --focus stack.2
+alt - k : yabai -m window --focus stack.3
+alt - l : yabai -m window --focus stack.4
 
 #change focus between external displays (left and right)
 #cmd - s: yabai -m display --focus west
