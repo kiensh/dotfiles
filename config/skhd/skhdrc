@@ -52,11 +52,11 @@ shift + cmd - e : yabai -m space --balance
 # ctrl + cmd - h : yabai -m window --swap west
 # ctrl + cmd - l : yabai -m window --swap east
 
-# move window and split
-shift + cmd - j : yabai -m window --warp south
-shift + cmd - k : yabai -m window --warp north
-shift + cmd - h : yabai -m window --warp west
-shift + cmd - l : yabai -m window --warp east
+# move to a stack position or warp in a BSP direction
+shift + cmd - h : ~/.config/skhd/move-window 1 west
+shift + cmd - l : ~/.config/skhd/move-window 2 east
+shift + cmd - j : ~/.config/skhd/move-window 3 south
+shift + cmd - k : ~/.config/skhd/move-window 4 north
 
 # move window to display left and right
 # shift + cmd - s : yabai -m window --display west; yabai -m display --focus west;

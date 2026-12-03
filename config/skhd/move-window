@@ -1,0 +1,8 @@
+#!/bin/sh
+# Move the focused window to a stack position or in a BSP direction.
+layout=$(yabai -m query --spaces --space | jq -er '.type') || exit 1
+case "$layout" in
+    # A swap raises the other window; --focus returns to the one we moved.
+    stack) exec yabai -m window --swap "stack.$1" --focus ;;
+    bsp)   exec yabai -m window --warp "$2" ;;
+esac
